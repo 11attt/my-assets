@@ -7,7 +7,7 @@ let currentNumber = 3;
 
 function guess(choice) {
     let requested = Number(document.getElementById("request").value);;
-    if (requested < score) {
+    if (requested > score) {
     return;
 }
     let nextNumber = Math.floor(
