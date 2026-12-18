@@ -1,0 +1,78 @@
+<html lang="en"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Higher Lower Same</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #171717;
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        .game {
+            background: #262626;
+            padding: 35px;
+            border-radius: 15px;
+            text-align: center;
+            width: 300px;
+        }
+
+        h1 {
+            color: #4ade80;
+        }
+
+        #number {
+            font-size: 70px;
+            font-weight: bold;
+            margin: 25px;
+        }
+
+        button {
+            padding: 12px 18px;
+            margin: 5px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 16px;
+            font-weight: bold;
+            background: #4ade80;
+            color: #171717;
+        }
+
+        button:hover {
+            background: #22c55e;
+        }
+
+        #result {
+            margin-top: 20px;
+            font-size: 18px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="game">
+        <h1>Higher Lower Same</h1>
+
+        <p>Current Number:</p>
+        <div id="number">6</div>
+
+        <p>Will the next number be...</p>
+
+        <button onclick="guess('higher')">Higher</button>
+        <button onclick="guess('lower')">Lower</button>
+        <button onclick="guess('same')">Same</button>
+
+        <div id="result">Incorrect! The number was 6</div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/gh/11attt/my-assets@main/hl.js"></script>
+
+
+</body></html>
