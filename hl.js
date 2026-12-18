@@ -14,7 +14,7 @@ function guess(choice) {
 
     if (choice === "higher" && nextNumber > currentNumber) {
         correct = true;
-        if (Math.floor(Math.random() * 4) + 1) < 4) {
+        if (Math.floor(Math.random() * 4) + 1 < 4) {
             rewardType = "medium";
         } else {
             rewardType = "low";
