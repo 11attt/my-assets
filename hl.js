@@ -6,6 +6,10 @@ let rewardType = "";
 let currentNumber = 3;
 
 function guess(choice) {
+    let requested = Number(document.getElementById("request").value);;
+    if (requested < score) {
+    return;
+}
     let nextNumber = Math.floor(
         Math.random() * (highNumber - lowNumber + 1)
     ) + lowNumber;
@@ -31,13 +35,13 @@ function guess(choice) {
         if (rewardType == "high") {
             score *= 2;
         } else {
-            score += 100;
+            score += requested;
         }
         document.getElementById("result").textContent =
             "Correct! The number was " + nextNumber;
     } else {
         console.log("the user is incorrect");
-        score -= 100;
+        score -= requested/2;
         document.getElementById("result").textContent =
             "Incorrect! The number was " + nextNumber;
     }
