@@ -37,7 +37,7 @@ function guess(choice) {
             "Correct! The number was " + nextNumber;
     } else {
         console.log("the user is incorrect");
-
+        score -= 100;
         document.getElementById("result").textContent =
             "Incorrect! The number was " + nextNumber;
     }
@@ -46,4 +46,6 @@ function guess(choice) {
 
     document.getElementById("number").textContent =
         currentNumber;
+    document.getElementById("scoreBoard").textContent =
+        "Score: "+score;
 }
