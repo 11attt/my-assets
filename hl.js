@@ -14,19 +14,12 @@ function guess(choice) {
 
     if (choice === "higher" && nextNumber > currentNumber) {
         correct = true;
-        if (Math.floor(Math.random() * 4) + 1 < 4) {
-            rewardType = "medium";
-        } else {
-            rewardType = "low";
-        }
+        rewardType = "medium";
     }
     else if (choice === "lower" && nextNumber < currentNumber) {
         correct = true;
-        if (Math.floor(Math.random() * 4) + 1) < 4) {
-            rewardType = "medium";
-        } else {
-            rewardType = "low";
-        }
+        rewardType = "medium";
+
     }
     else if (choice === "same" && nextNumber === currentNumber) {
         correct = true;
