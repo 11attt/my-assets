@@ -1,7 +1,7 @@
 
 let lowNumber = 1;
 let highNumber = 21;
-let score = 0;
+let score = 100;
 let rewardType = "";
 let currentNumber = 3;
 
